@@ -66,4 +66,3 @@ Call-Kit/
 - Handling call actions through CallKit
 - Integrating with the system telephony experience
 - Understanding VoIP calling workflows
-```
